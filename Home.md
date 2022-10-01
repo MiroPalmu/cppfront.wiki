@@ -6,7 +6,7 @@ This wiki collects some Cpp2 language design notes, and links to related project
 
 These Cpp2/cppfront design notes cover things like rationale for a given design choice, and alternatives considered. They are not intended to be exhaustive, but to give a basic answer to why something is the way it is, always subject to "this is an experiment! we'll learn."
 
-**[[Design note: UFCS]]** Why does UFCS use fallback semantics (prefer a member function)? Doesn't that mean that adding a member function later could silently change behavior of existing call sites?
+- **[[Design note: UFCS]]** Why does UFCS use fallback semantics (prefer a member function)? Doesn't that mean that adding a member function later could silently change behavior of existing call sites?
 
 ## Related projects
 
