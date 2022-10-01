@@ -1,6 +1,6 @@
-## Q: Why does UFCS use fallback semantics (prefer a member function)? Doesn't that mean that adding a member function later could silently change behavior of existing call sites?
+### Q: Why does UFCS use fallback semantics (prefer a member function)? Doesn't that mean that adding a member function later could silently change behavior of existing call sites?
 
-## A: Yes, and the principle is that the type author should be in control of their type.
+### A: Yes, and the principle is that the type author should be in control of their type.
 
 Many aspects of this were raised and discussed in WG 21 when we looked at UFCS proposals over the past decade, and here's a partial brain dump of some highlights.
 
