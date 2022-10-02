@@ -8,6 +8,7 @@ These Cpp2/cppfront design notes cover things like rationale for a given design 
 
 - **[[Design note: UFCS]]** Why does UFCS use fallback semantics (prefer a member function)? Doesn't that mean that adding a member function later could silently change behavior of existing call sites?
 - **[[Design note: const objects by default]]** Should objects be `const`? Mostly yes.
+- **[[Design note: unsafe code]]** Yes, I intend that we should be able to write very-low-level facilities in Cpp2. No, that doesn't mean a monolithic "unsafe" block... I think we can do better.
 
 ## Related projects
 
