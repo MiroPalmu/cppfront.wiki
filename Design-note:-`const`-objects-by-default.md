@@ -1,6 +1,8 @@
-One of the most frequent suggestions I get is to make objects `const` by default.
+### Q: Should objects be `const` by default?
 
-I mostly agree!
+### A: For non-locals, yes!
+
+One of the most frequent suggestions I get is to make objects `const` by default. I mostly agree!
 
 In Cpp2, most objects are `const` by default. Most notably:
 - Parameters are `const` by default. For parameters, `in` is the default, and it not only implies `const` but it cannot be overridden to be mutable (if you want that, use `inout` which is a non-default).
