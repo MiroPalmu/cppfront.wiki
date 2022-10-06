@@ -17,4 +17,4 @@ Here are some projects related to cppfront. Note that these are created and main
 
 - **[/modern-cmake/cppfront](https://github.com/modern-cmake/cppfront).** A modern CMake (3.23+) build for cppfront, complete with automatic cpp2-to-cpp1 translation. Compatible with `find_package`, `add_subdirectory`, and `FetchContent`.
 - **[/JohelEGP/jegp.cmake_modules/#jegpcpp2](https://github.com/JohelEGP/jegp.cmake_modules/#jegpcpp2).** A CMake module to build Cpp2 source files.
-- **[Meson support for cppfront](https://nibblestew.blogspot.com/2022/10/using-cppfront-with-meson.html).** As official as it gets... by Jussi Pakkanen, creator of Meson.
+- **[Meson support for cppfront](https://nibblestew.blogspot.com/2022/10/using-cppfront-with-meson.html).** By Jussi Pakkanen, creator of Meson.
