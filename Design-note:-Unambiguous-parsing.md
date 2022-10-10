@@ -57,6 +57,8 @@ However, eventually I decided `<` `>` was better for two reasons:
 
 Also, I know that some languages put a prefix on template/generic argument lists (e.g., `!`); by itself this doesn't solve the problems here if we still use `<` and `>`, and (admittedly a matter of my personal taste) I considered it a bit ugly, so I didn't want to use it except as a last resort if nothing else worked. I think the current solution is better for Cpp2... other solutions may well be better for other languages, so this is not at all a diss of other languages' choices!
 
+---
+
 #### (\*\*)
 
 Even though in today's C++ grammar many of challenging cases aren't actually ambiguous, they still surely are:
