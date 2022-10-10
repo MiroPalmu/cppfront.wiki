@@ -12,6 +12,7 @@ These Cpp2/cppfront design notes cover things like rationale for a given design 
 - **[[Design note: ABI]].** Cpp2 is ABI-neutral, but its immunity from backward compatibility constraints presents an opportunity for link-level improvements, not just source-level improvements.
 - **[[Design note: Postfix operators]].** Why are unary `*` and `&` postfix? What about `++`? Why does the `->` operator naturally disappear?
 - **[[Design note: Postfix unary operators vs binary operators]].** What about examples like `a**b`?
+- **[[Design note: Unambiguous parsing]].** How does Cpp2 parse things that seem ambiguous and/or challenging, like `a<b>c,d>`?
 
 ## Related projects
 
