@@ -10,7 +10,7 @@ These Cpp2/cppfront design notes cover things like rationale for a given design 
 - **[[Design note: const objects by default]].** Should objects be `const`? Mostly yes.
 - **[[Design note: unsafe code]].** Yes, I intend that we should be able to write very-low-level facilities in Cpp2. No, that doesn't mean a monolithic "unsafe" block... I think we can do better.
 - **[[Design note: ABI]].** Cpp2 is ABI-neutral, but its immunity from backward compatibility constraints presents an opportunity for link-level improvements, not just source-level improvements.
-- **[[Design note: Postfix unary \* and \& vs binary \* and \&]].** What about examples like `a**b` or `a&&b`?
+- **[[Design note: Postfix unary operators vs binary operators]].** What about examples like `a**b` or `a&&b`?
 
 ## Related projects
 
