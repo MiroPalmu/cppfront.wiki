@@ -1,6 +1,6 @@
 ### Q: How does Cpp2 parse things that seem ambiguous? For example, _template-argument_ has the two productions _expression_ and _id-expression_, and wouldn't an identifier match both of those? Or what about `a<b,c>d`, doesn't that depend on whether `a` is a template or a comparable object?
 
-### A: First match wins, there are no comma-expressions, and relational expression in a _template-argument_ must be parenthesized
+### A: First match wins, there are no comma-expressions, and a relational comparison in a _template-argument_ must be parenthesized
 
 Let's take these one at a time. First:
 
