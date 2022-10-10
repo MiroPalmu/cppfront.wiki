@@ -53,6 +53,9 @@ When you have postfix `*`, there's no need for a separate `->` operator, because
 
 To illustrate, here are two snippets from the cppfront compiler itself. On the left is how the code is written today in Cpp1 syntax, and on the right is how I want to be able to write the code in Cpp2 syntax.
 
-**A request:** As a quick exercise, please take 30 seconds to just read the right-hand side, and reason about what each highlighted expression means. Then consider the left-hand side, and remember that all the prefix operators actually apply (unless parenthesized) to the _most distant_ thing that's furthest away(!).
+**A request:** As a quick exercise, please:
+- Take 30 seconds to just read the right-hand side, and reason about what each highlighted expression means.
+- Then consider the left-hand side, and remember that all the prefix operators actually apply (unless parenthesized) to the _most distant_ thing that's furthest away(!).
+- Finally, consider the right-hand side again, and think about why you don't need parentheses, and how this fits with consistently left-to-right function chaining.
 
 ![image](https://user-images.githubusercontent.com/1801526/194787525-9736605c-2746-4639-803c-a93a5b13e4d7.png)
