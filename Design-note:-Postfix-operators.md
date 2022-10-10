@@ -58,4 +58,4 @@ To illustrate, here are two snippets from the cppfront compiler itself. On the l
 - Then consider the left-hand side, and remember that all the prefix operators actually apply (unless parenthesized) to the _most distant_ thing that's furthest away(!).
 - Finally, consider the right-hand side again, and think about why you don't need parentheses, and how this fits with consistently left-to-right function chaining.
 
-![image](https://user-images.githubusercontent.com/1801526/194787525-9736605c-2746-4639-803c-a93a5b13e4d7.png)
+![image](https://user-images.githubusercontent.com/1801526/194787872-2a42b41d-33af-4f2d-ae20-890a84e39f3a.png)
