@@ -41,7 +41,7 @@ which parses `a<...>` as a _template-id_ with two arguments, `b>c` and `d`.
 
 ---
 
-#### (\*)
+#### (\*) Template `<` `>` syntax, other options considered
 
 I also considered other options.
 
@@ -57,7 +57,7 @@ Also, I know that some languages put a prefix on template/generic argument lists
 
 ---
 
-#### (\*\*)
+#### (\*\*) Why `<` `>` `,` make parsing today's C++ hard
 
 Even though in today's C++ grammar many of challenging cases aren't actually ambiguous, they still surely are:
 - visually ambiguous to programmers, so I want to improve them under the goal of improving "simplicity"; and
@@ -71,7 +71,7 @@ Note these complications don't arise in C#, even though C# also uses `<` and `>`
 
 #### (\*\*\*) Parsing issues in today's C++
 
-**Note:** The disambiguation I describe above (see where this note is referenced) is completely unlike today's vexing parse "if it can be a declaration, it is" disambiguation, which is truly awful because it requires directing the parse production selection based on whether a name is a type or not... which means today it requires name lookup (semantic analysis!) to decide the parse, which is totally backward from the proper "lex -> parse -> sema" order with all steps independent. Cpp2 has nothing like that problem, I never require sema to guide parsing.
+The "if it can be an expression, it is" disambiguation I describe above for Cpp2 (see where this note is referenced) is completely unlike today's vexing parse "if it can be a declaration, it is" disambiguation, which is truly awful because it requires directing the parse production selection based on whether a name is a type or not... which means today it requires name lookup (semantic analysis!) to decide the parse, which is totally backward from the proper "lex -> parse -> sema" order with all steps independent. Cpp2 has nothing like that problem, I never require sema to guide parsing.
 
 If you're not familiar with issues in today's C++, here are two examples.
 
