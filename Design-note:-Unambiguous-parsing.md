@@ -75,7 +75,7 @@ Note these complications don't arise in C#, even though C# also uses `<` and `>`
 
 If you're not familiar with issues in today's C++, here are two examples.
 
-##### Basic vexing parse example
+##### Basic vexing parse example (today's C++, not Cpp2)
 
 Here's my standard vexing parse example... see [Godbolt link](https://godbolt.org/z/eoo53hxje):
 
@@ -106,7 +106,7 @@ int main() {
 // #if 0, prints "it's a function"
 ```
 
-##### Thomas Neumann's templates-and-commas example
+##### Thomas Neumann's templates-and-commas parse change example (today's C++, not Cpp2)
 
 Thomas Neumann gives the following similar example that illustrates fun with comma operators and templates... see [Godbolt link](https://godbolt.org/z/hs8fzvTcv):
 
