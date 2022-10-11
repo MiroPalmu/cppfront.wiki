@@ -6,9 +6,7 @@ Let's take these one at a time. First:
 
 > For example, _template-argument_ has the two productions _expression_ and _id-expression_, and wouldn't an identifier match both of those? 
 
-In Cpp2, my intent is that the productions are tried in order. By deterministically taking the first match, we can eliminate any ambiguity when input could match more than one production. In the _template-argument_ example, this means that "if it can be an expression, it is." (Similarly, _statement_ has several productions, and some program text could match more than one production; the parsing rule is "if it can be an <earlier production>, it is.")
-
-_**Note:** This disambiguation is completely unlike today's vexing parse "if it can be a declaration, it is" disambiguation, which is truly awful because it requires directing the parse production selection based on whether a name is a type or not... which means today it requires name lookup (semantic analysis!) to decide the parse, which is totally backward from the proper "lex -> parse -> sema" order with all steps independent. Cpp2 has nothing like that problem, I never require sema to guide parsing._
+In Cpp2, my intent is that the productions are tried in order. By deterministically taking the first match, we can eliminate any ambiguity when input could match more than one production. In the _template-argument_ example, this means that "if it can be an expression, it is." (Similarly, _statement_ has several productions, and some program text could match more than one production; the parsing rule is "if it can be an <earlier production>, it is.") **(\*\*\*)**
 
 [Here's the parse.h code for _template-argument_](https://github.com/hsutter/cppfront/blob/main/source/parse.h#L1807-L1812): 
 
@@ -68,3 +66,69 @@ Even though in today's C++ grammar many of challenging cases aren't actually amb
 This comes up even if you're not writing a full C++ parser, just an approximate "tag" parser that tries to be much faster than an accurate C++ parser. In the past decade I've seen several efforts where people write new C++ parsers of both kinds, accurate and approximate, and each parser author I've talked to raised this class of example. The problem examples are just common enough in real code that even an approximate parser has to do something sensible with them.
 
 Note these complications don't arise in C#, even though C# also uses `<` and `>` for generics. That's because C# doesn't have non-type template arguments (or the capability to do type computations that would involve relational comparison) and so a relational expression naturally cannot occur in a generic argument in C#. C# also doesn't have comma-expressions. So there seems to be some prior art experience that simply banning (unparenthesized) relational comparisons inside template argument lists, and banning comma-expressions everywhere, would similarly sidestep the issue in Cpp2.
+
+---
+
+#### (\*\*\*) Parsing issues in today's C++
+
+**Note:** The disambiguation I describe above (see where this note is referenced) is completely unlike today's vexing parse "if it can be a declaration, it is" disambiguation, which is truly awful because it requires directing the parse production selection based on whether a name is a type or not... which means today it requires name lookup (semantic analysis!) to decide the parse, which is totally backward from the proper "lex -> parse -> sema" order with all steps independent. Cpp2 has nothing like that problem, I never require sema to guide parsing.
+
+If you're not familiar with issues in today's C++, here are two examples.
+
+##### Basic vexing parse example
+
+Here's my standard vexing parse example... see [Godbolt link](https://godbolt.org/z/eoo53hxje):
+
+```
+// Illustrate sema (name lookup) changing parsing in today's C++
+// Note that #if 1 vs. #if 0 give totally different parse trees
+
+struct a {};
+
+#if 1
+    a c;
+#else
+    struct c {};
+#endif
+
+int main() {
+    a b(c);
+    if constexpr( std::is_function_v<decltype(b)> ) {
+        std::cout << "it's a function\n";
+    }
+    else {
+        std::cout << "it's not a function\n";
+    }
+}
+
+// #if 1, prints "it's not a function"
+
+// #if 0, prints "it's a function"
+```
+
+##### Thomas Neumann's templates-and-commas example
+
+Thomas Neumann gives the following similar example that illustrates fun with comma operators and templates... see [Godbolt link](https://godbolt.org/z/hs8fzvTcv):
+
+```
+// Illustrate sema (name lookup) changing parsing in today's C++
+// Note that #if 1 vs. #if 0 give totally different parse trees
+
+#if 1
+template <int T, int T2>
+struct foo {};
+#else
+constexpr int foo = 2;
+constexpr int a = 3;
+#endif
+
+int main() {
+    foo<1,2> a; // line 10
+}
+
+// #if 1, gcc and Clang emit this warning:
+//  unused variable 'a'
+
+// #if 0, gcc and Clang emit this warning:
+//   left operand of comma operator has no effect
+```
