@@ -136,8 +136,10 @@ int main() {
 ```
 
 Today, code like `a b(c);` and `foo<1,2> a;` is unambiguous, but very difficult to figure out (in roughly increasing order of importance):
-- _for the compiler_, which has to use a crystal ball to look into the should-be-future sema phase to figure out how to guide the previous parse phase;
+- _for the compiler_, which is required to be a Time Lord (or use a crystal ball) to jump into the should-be-future sema phase to figure out how to guide the previous parse phase and then jump back to the should-be-past unfinished parse phase;
 - _for tools_, such as a refactoring tool that wants to move `main`'s line of code to somewhere else, but where the identical code can not only change meaning due to name lookup and the names in scope (which can happen sometimes in any language) but actually have a totally different language parse meaning (which goes far beyond the 'identical code could change meaning elsewhere' problem in most languages); and
 - (most importantly) _for the human reading the code_, who has to do the same non-local go-look-elsewhere-to-see-what-this-identifier-is before they can know what the code they just wrote even means.
 
-Cpp2 has nothing like this, it never requires sema to guide parsing.
+Cpp2 strictly avoids this, and never requires sema to guide parsing. When I say "context-free parsing" this is the primary thing I have in mind... the compiler (and the human) can always parse the current piece of code without getting non-local information from elsewhere.
+
+Aside: I've heard people complain about unbounded lookahead as another parsing issue in today's C++, but that just isn't a major problem in practice in my experience. Sure, it's always nice to reduce lookahead, but lookahead is just not a major problem I hear about in practice for compilers, tools, or humans to anywhere near the degree that (a) preprocessor macros and (b) parse-sema inversion/entanglement are real major problems that interfere with creating new parsers and tools for C++ today. When I see people write new C++ parsers, I regularly hear them bemoan macros and parse-sema inversion/entanglement. I don't hear them complain about lookahead. YMMV.
