@@ -123,7 +123,7 @@ constexpr int a = 3;
 #endif
 
 int main() {
-    foo<1,2> a; // line 10
+    foo<1,2> a;
 }
 
 // #if 1, gcc and Clang emit this warning:
