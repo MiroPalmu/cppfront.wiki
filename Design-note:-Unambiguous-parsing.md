@@ -6,7 +6,7 @@ Let's take these one at a time. First:
 
 > For example, _template-argument_ has the two productions _expression_ and _id-expression_, and wouldn't an identifier match both of those? 
 
-In Cpp2, my intent is that the productions are tried in order. By deterministically taking the first match, we can eliminate any ambiguity when input could match more than one production. In the _template-argument_ example, this means that "if it can be an expression, it is." (Similarly, _statement_ has several productions, and some program text could match more than one production; the parsing rule is "if it can be an <earlier production>, it is.") **(\*\*\*)**
+In Cpp2, my intent is that the productions are tried in order. By deterministically taking the first match, we can eliminate any ambiguity when input could match more than one production. In the _template-argument_ example, this means that "if it can be an expression, it is." (Similarly, _statement_ has several productions, and some program text could match more than one production; the parsing rule is "if it can be a _some earlier production_, it is.") **(\*\*\*)**
 
 [Here's the parse.h code for _template-argument_](https://github.com/hsutter/cppfront/blob/main/source/parse.h#L1807-L1812): 
 
