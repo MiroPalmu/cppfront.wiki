@@ -82,6 +82,7 @@ Here's my standard vexing parse example... see [Godbolt link](https://godbolt.or
 ```
 // Illustrate sema (name lookup) changing parsing in today's C++
 // Note that #if 1 vs. #if 0 give totally different parse trees
+// https://godbolt.org/z/eoo53hxje
 
 struct a {};
 
@@ -113,6 +114,7 @@ Thomas Neumann gives the following similar example that illustrates fun with com
 ```
 // Illustrate sema (name lookup) changing parsing in today's C++
 // Note that #if 1 vs. #if 0 give totally different parse trees
+// https://godbolt.org/z/4Kzvz6xoP
 
 #if 1
     template <int T, int T2>
