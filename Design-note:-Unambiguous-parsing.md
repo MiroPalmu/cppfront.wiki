@@ -55,7 +55,7 @@ However, eventually I decided `<` `>` was better for two reasons:
 - It makes Cpp2 much easier for cppfront and for programmers, by letting both easily distinguish the meaning of `a<b>` vs `a[b]` locally without having to go off and do name lookup (in the compiler or by manual scrolling around) to figure out whether `a` is the name of a template or of an object that overloaded `operator[]`.
 - It reduced the delta with today's Cpp1 syntax, which I want to minimize unless there's a compelling reason to be different (and here there isn't).
 
-Also, I know that some languages put a prefix on template/generic argument lists (e.g., `!`); by itself this doesn't solve the problems here if we still use `<` and `>`, and (admittedly a matter of my personal taste) I considered it a bit ugly, so I didn't want to use it except as a last resort if nothing else worked. I think the current solution is better for Cpp2... other solutions may well be better for other languages, so this is not at all a diss of other languages' choices!
+Also, I know that some languages put a prefix on template/generic argument lists (e.g., `!`). By itself, that doesn't solve the problems here if we still use `<` and `>`, and (admittedly a matter of my personal taste) I considered it a bit ugly, so I didn't want to use it except as a last resort if nothing else worked. I think the current solution is better for Cpp2... other solutions may well be better for other languages, so this is not at all a diss of other languages' choices!
 
 ---
 
