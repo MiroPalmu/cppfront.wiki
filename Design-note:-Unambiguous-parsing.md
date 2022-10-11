@@ -71,7 +71,7 @@ Note these complications don't arise in C#, even though C# also uses `<` and `>`
 
 #### (\*\*\*) Parsing issues in today's C++
 
-The "if it can be an expression, it is" disambiguation I describe above for Cpp2 (see where this note is referenced) is completely unlike today's vexing parse "if it can be a declaration, it is" disambiguation, which is truly awful because it requires directing the parse production selection based on whether a name is a type or not... which means today it requires name lookup (semantic analysis!) to decide the parse, which is totally backward from the proper "lex -> parse -> sema" order with all steps independent. Cpp2 has nothing like that problem, I never require sema to guide parsing.
+The "if it can be an expression, it is" disambiguation I describe above for Cpp2 (see where this note is referenced) is completely unlike today's vexing parse "if it can be a declaration, it is" disambiguation, which is truly awful because it requires directing the parse production selection based on whether a name is a type or not... which means today it requires name lookup (semantic analysis!) to decide the parse, which is totally backward from the proper "lex -> parse -> sema" order with all steps independent.
 
 If you're not familiar with issues in today's C++, here are two examples.
 
@@ -132,3 +132,10 @@ int main() {
 // #if 0, gcc and Clang emit this warning:
 //   left operand of comma operator has no effect
 ```
+
+Today, code like `a b(c);` and `foo<1,2> a;` is unambiguous, but very difficult to figure out (in roughly increasing order of importance):
+- _for the compiler_, which has to use a crystal ball to look into the should-be-future sema phase to figure out how to guide the previous parse phase;
+- _for tools_, such as a refactoring tool that wants to move `main`'s line of code to somewhere else, but where the identical code can not only change meaning due to name lookup and the names in scope (which can happen sometimes in any language) but actually have a totally different language parse meaning (which goes far beyond the 'identical code could change meaning elsewhere' problem in most languages); and
+- (most importantly) _for the human reading the code_, who has to do the same non-local go-look-elsewhere-to-see-what-this-identifier-is before they can know what the code they just wrote even means.
+
+Cpp2 has nothing like this, it never requires sema to guide parsing.
