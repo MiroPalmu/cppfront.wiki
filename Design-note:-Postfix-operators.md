@@ -27,7 +27,9 @@ This reads left to right:
 - `f(42)*` is type `(int) -> string`, a function that takes an `int` and returns a `string`.
 - `f(42)*(1)` is type `string`, a `string`.
 
-<center><img src="https://user-images.githubusercontent.com/1801526/194786936-876290bd-63df-4f26-9b6c-d3d19fd0f3f0.png" width=67% height=67%></center>
+<p align="center">
+<img src="https://user-images.githubusercontent.com/1801526/194786936-876290bd-63df-4f26-9b6c-d3d19fd0f3f0.png" width=67% height=67%>
+</p>
 
 Similarly, consider:
 
@@ -37,7 +39,9 @@ This also reads left to right:
 - `x` is type `*int`, a pointer to an `int`.
 - `x*` is type `int`, an `int`.
 
-<center><img src="https://user-images.githubusercontent.com/1801526/194786991-30e58d60-e3b2-49d2-9547-4310d0c09d72.png" width=33% height=33%></center>
+<p align="center">
+<img src="https://user-images.githubusercontent.com/1801526/194786991-30e58d60-e3b2-49d2-9547-4310d0c09d72.png" width=33% height=33%>
+</p>
 
 In Cpp2, my current experiment to disambiguate postfix unary operators that look similar to binary operators is that the postfix unary operators have to be written without intervening whitespace, such as `x*`. And that's pretty much the only rule to remember... additionally, as a convenience, cases like `x**y` mean the same as `x* * y` since they can't mean anything else, which is convenient so we can still write things like `a*b` and `a*2` conveniently with the obvious meaning. That's the current experiment!
 
