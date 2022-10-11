@@ -108,18 +108,18 @@ int main() {
 
 ##### Thomas Neumann's templates-and-commas parse change example (today's C++, not Cpp2)
 
-Thomas Neumann gives the following similar example that illustrates fun with comma operators and templates... see [Godbolt link](https://godbolt.org/z/hs8fzvTcv):
+Thomas Neumann gives the following similar example that illustrates fun with comma operators and templates... see [Godbolt link](https://godbolt.org/z/4Kzvz6xoP):
 
 ```
 // Illustrate sema (name lookup) changing parsing in today's C++
 // Note that #if 1 vs. #if 0 give totally different parse trees
 
 #if 1
-template <int T, int T2>
-struct foo {};
+    template <int T, int T2>
+    struct foo {};
 #else
-constexpr int foo = 2;
-constexpr int a = 3;
+    constexpr int foo = 2;
+    constexpr int a = 3;
 #endif
 
 int main() {
