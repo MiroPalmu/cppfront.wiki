@@ -13,7 +13,7 @@ These Cpp2/cppfront design notes cover things like rationale for a given design 
 - **[[Design note: Postfix operators]].** Why are unary `*` and `&` postfix? What about `++`? Why does the `->` operator naturally disappear?
 - **[[Design note: Postfix unary operators vs binary operators]].** What about examples like `a**b`?
 - **[[Design note: Unambiguous parsing]].** How does Cpp2 parse things that seem ambiguous and/or challenging, like `a<b>c,d>`?
-- **[[Design note: Replacing the preprocessor with reflection generation]].** How will we handle cross-platform code without the preprocessor? For example, `#if WIN32 > use this`, and `#if LINUX > use that`?
+- **[[Design note: Replacing the preprocessor with reflection and generation]].** How will we handle cross-platform code without the preprocessor? For example, `#if WIN32 > use this`, and `#if LINUX > use that`?
 
 ## Related projects
 
