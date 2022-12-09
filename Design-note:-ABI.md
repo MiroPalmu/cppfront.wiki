@@ -10,4 +10,8 @@ For example, it would be easy to have Cpp2 functions use a specific platform-sup
 
 Such ABI improvements can be desirable for performance and other reasons. For example, we might want a different Windows ABI for Cpp2 functions when passing `std::span`. See ["std::span is not zero-cost on Microsoft ABI"](https://developercommunity.visualstudio.com/t/std::span-is-not-zero-cost-because-of-th/1429284)  and the [Reddit discussion](https://www.reddit.com/r/cpp/comments/p0pkcv/stdspan_is_not_zerocost_on_microsoft_abi/).
 
-One core ABI issue is versioning: Once the basic language implementation is complete and fairly solid, one of the parts of the Cpp2 design that I haven't talked about yet and aim to get to is first-class support for versioning... including things like deprecation, and also exploring what that means for adding functions and data members to classes, including distinguishing between ABI-compatible changes ("minor" versions in my view) and ABI-breaking changes ("major" versions) and compile-time language support for committing to the version of a type you intend to use.
+### Q: What about evolving a Cpp2 function's/type's ABI?
+
+### A: I aim to address that as part of general versioning.
+
+Once the basic language implementation is complete and fairly solid, one of the parts of the Cpp2 design that I haven't talked about yet and aim to get to is first-class support for versioning... including things like deprecation, and also exploring what that means for adding functions and data members to classes, including distinguishing between ABI-compatible changes ("minor" versions in my view) and ABI-breaking changes ("major" versions) and compile-time language support for committing to the version of a type you intend to use.
