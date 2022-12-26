@@ -23,10 +23,10 @@ Note that this snippet's comment also answers the second example... next:
 
 > Or what about `a<b,c>d`, doesn't that depend on whether `a` is a template or a comparable object?
 
-Ah, templates and commas and relational comparisons, oh my! In today's C++ these are a delightful (let's call it that) parse because of the comma operator and the overloading of the `<` and `>` tokens for template parameter/argument lists and relational comparisons.
+Ah, templates and commas and relational comparisons, oh my! In today's C++ these are a delightful (let's call it that) parse because of the comma operator (note this can be visually rather than actually ambiguous) and the overloading of the `<` and `>` tokens for template parameter/argument lists and relational comparisons.
 
-In Cpp2 my intent is to make this a non-problem (famous last words!) by addressing this in two chunks:
-- Cpp2 has no comma operator, so that removes the possibility of `b,c` being a comma-expression.
+In Cpp2 my intent is to make this a non-problem (famous last words!) for both actual and visual ambiguity:
+- Cpp2 has no comma operator, so that removes the possibility of `b,c` visually being a comma-expression.
 - Cpp2 requires a relational comparison expression in a _template-argument-list_ to be parenthesized. **(\*)**
 
 The reason I deliberately disallow unparenthesized relational comparisons in template arguments is as a simple way to avoid the many subtle issues that have complicated today's C++ parsers in this area.**(\*\*)** For example, a regularly cited one is this minor variation of the above example:
@@ -65,7 +65,7 @@ Even though in today's C++ grammar many of challenging cases aren't actually amb
 
 This comes up even if you're not writing a full C++ parser, just an approximate "tag" parser that tries to be much faster than an accurate C++ parser. In the past decade I've seen several efforts where people write new C++ parsers of both kinds, accurate and approximate, and each parser author I've talked to raised this class of example. The problem examples are just common enough in real code that even an approximate parser has to do something sensible with them.
 
-Note these complications don't arise in C#, even though C# also uses `<` and `>` for generics. That's because C# doesn't have non-type template arguments (or the capability to do type computations that would involve relational comparison) and so a relational expression naturally cannot occur in a generic argument in C#. C# also doesn't have comma-expressions. So there seems to be some prior art experience that simply banning (unparenthesized) relational comparisons inside template argument lists, and banning comma-expressions everywhere, would similarly sidestep the issue in Cpp2.
+Note these complications don't arise in C#, even though C# also uses `<` and `>` for generics. That's because C# doesn't have non-type template arguments (or the capability to do type computations that would involve relational comparison) and so a relational expression naturally cannot occur in a generic argument in C#. C# also doesn't have comma-expressions. So there seems to be some prior art experience that simply banning (unparenthesized) relational comparisons inside template argument lists, and for good (visual) measure banning comma-expressions everywhere, would similarly sidestep the issue in Cpp2.
 
 ---
 
