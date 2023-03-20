@@ -1,7 +1,7 @@
 
 # `operator=`, `this` & `that`
 
-> ### Contents
+> ## Contents
 > - `this` is explicit
 > - `operator=` is the name for all value-setting functions: construction, assignment, conversion, and destruction
 > - `that` is explicit, used for copy/move
