@@ -2,6 +2,14 @@ Welcome to the cppfront wiki!
 
 This wiki collects some Cpp2 language design notes, and links to related projects.
 
+## Cpp2 info
+
+The beginnings of documentation...
+
+- **[`operator=`, `this` & `that`](https://github.com/hsutter/cppfront/wiki/Cpp2:-operator=,-this-&-that).** Unification of { copy, move, convert } x { construction, assignment }, with notes about how they are related and the special `this` and `that` parameters.
+- [[operator=, this & that]]. 
+
+
 ## Design notes
 
 These Cpp2/cppfront design notes cover things like rationale for a given design choice, and alternatives considered. They are not intended to be exhaustive, but to give a basic answer to why something is the way it is, always subject to "this is an experiment! we'll learn."
