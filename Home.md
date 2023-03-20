@@ -7,7 +7,7 @@ This wiki collects some Cpp2 language design notes, and links to related project
 The beginnings of documentation...
 
 - **[`operator=`, `this` & `that`](https://github.com/hsutter/cppfront/wiki/Cpp2:-operator=,-this-&-that).** Unification of { copy, move, convert } x { construction, assignment }, with notes about how they are related and the special `this` and `that` parameters.
-- [[operator=, this & that]]. 
+- [[Cpp2: operator=, this & that]]. 
 
 
 ## Design notes
