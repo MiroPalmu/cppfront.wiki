@@ -22,7 +22,7 @@ The name `this` may only be used for the first parameter of a type-scope functio
 - **`in this`**: Writing `myfunc: (this /*...*/)`, which is shorthand for `myfunc: (in this /*...*/)`, defines a Cpp1 `const`-qualified member function, because  `in` parameters are `const`.
 - **`inout this`**: Writing `myfunc: (inout this /*...*/)` defines a Cpp1 non-`const` member function.
 - **`out this`**: Writing `myfunc: (out this /*...*/)` defines a Cpp1 constructor... and more. (See below.)
-- **`move this`**: Writing `myfunc: (move this /*...*/)` defines a Cpp1 `&&`-qualified member function, or if there are no additional parameters is defines the destructor.
+- **`move this`**: Writing `myfunc: (move this /*...*/)` defines a Cpp1 `&&`-qualified member function, or if there are no additional parameters it defines the destructor.
 
 A `this` parameter can additionally be declared as one of the following:
 - **`virtual`**: Writing `myfunc: (virtual this /*...*/)` defines a new virtual function.
