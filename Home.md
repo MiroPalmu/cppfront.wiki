@@ -21,7 +21,6 @@ These Cpp2/cppfront design notes cover things like rationale for a given design 
 - **[[Design note: Postfix unary operators vs binary operators]].** What about examples like `a**b`?
 - **[[Design note: Unambiguous parsing]].** How does Cpp2 parse things that seem ambiguous and/or challenging, like `a<b>c,d>`?
 - **[[Design note: Replacing the preprocessor with reflection and generation]].** How will we handle cross-platform code without the preprocessor? For example, `#if WIN32 > use this`, and `#if LINUX > use that`?
-- **[[Design note: Namespaces]].** Should namespaces be their own standalone feature, as in Cpp1? Maybe, but I'm going to see if we can do better using metaclass functions and partial types.
 - **[[Design note: Capture]].** Should the syntax be suffix `$` or something else?
 
 ## Related projects
