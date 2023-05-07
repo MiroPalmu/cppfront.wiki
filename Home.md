@@ -28,6 +28,7 @@ These Cpp2/cppfront design notes cover things like rationale for a given design 
 
 Here are some projects related to cppfront. Note that these are created and maintained by other people, and I generally don't know much about them. If you think I'm linking to one that shouldn't be linked to, please open an issue and explain why; thanks!
 
+- **[Clang Format with Cpp2 support](https://github.com/JohelEGP/llvm-project/wiki/Format-Cpp2).** By Johel Ernesto Guerrero Peña. A Clang Format fork with support for Cpp2 syntax.
 - **[Conan recipe for cppfront](https://github.com/conan-io/conan-center-index/tree/master/recipes/cppfront).** By Fernando Pelliccioni. A cppfront Conan recipe/package in the Conan Center Index (the official package index for Conan). Here is [a sample for using cppfront with Conan and CMake](https://github.com/fpelliccioni/cppfront-usage).
 - **[/modern-cmake/cppfront](https://github.com/modern-cmake/cppfront).** A modern CMake (3.23+) build for cppfront, complete with automatic cpp2-to-cpp1 translation. Compatible with `find_package`, `add_subdirectory`, and `FetchContent`.
 - **[/JohelEGP/jegp.cmake_modules/#jegpcpp2](https://github.com/JohelEGP/jegp.cmake_modules/#jegpcpp2).** A CMake module to build Cpp2 source files.
