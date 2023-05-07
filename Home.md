@@ -26,7 +26,7 @@ These Cpp2/cppfront design notes cover things like rationale for a given design 
 
 ## Related projects
 
-Here are some projects related to cppfront. Note that these are created and maintained by other people, and I generally don't know much about them. If you think I'm linking to one that shouldn't be linked to, please open an issue and explain why; thanks!
+Here are some useful projects related to cppfront. These are created and maintained by other people (thanks!), so please direct questions and bug report to the authors. If you think I'm linking to one that shouldn't be linked to, please open an issue and explain why; thanks!
 
 - **[Clang Format with Cpp2 support](https://github.com/JohelEGP/llvm-project/wiki/Format-Cpp2).** By Johel Ernesto Guerrero Peña. A Clang Format fork with support for Cpp2 syntax.
 - **[Conan recipe for cppfront](https://github.com/conan-io/conan-center-index/tree/master/recipes/cppfront).** By Fernando Pelliccioni. A cppfront Conan recipe/package in the Conan Center Index (the official package index for Conan). Here is [a sample for using cppfront with Conan and CMake](https://github.com/fpelliccioni/cppfront-usage).
