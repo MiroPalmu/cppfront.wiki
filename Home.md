@@ -29,9 +29,9 @@ These Cpp2/cppfront design notes cover things like rationale for a given design 
 Here are some useful projects related to cppfront. These are created and maintained by other people (thanks!), so please direct questions and bug report to the authors. If you think I'm linking to one that shouldn't be linked to, please open an issue and explain why; thanks!
 
 - **[Clang Format with Cpp2 support](https://github.com/JohelEGP/llvm-project/wiki/Format-Cpp2).** By Johel Ernesto Guerrero Peña. A Clang Format fork with support for Cpp2 syntax.
+- **[Meson support for cppfront](https://nibblestew.blogspot.com/2022/10/using-cppfront-with-meson.html).** By Jussi Pakkanen, creator of Meson.
+- **[/JohelEGP/jegp.cmake_modules/#jegpcpp2](https://github.com/JohelEGP/jegp.cmake_modules/#jegpcpp2).** By Johel Ernesto Guerrero Peña. A CMake module to build Cpp2 source files.
 - **[Conan recipe for cppfront](https://github.com/conan-io/conan-center-index/tree/master/recipes/cppfront).** By Fernando Pelliccioni. A cppfront Conan recipe/package in the Conan Center Index (the official package index for Conan). Here is [a sample for using cppfront with Conan and CMake](https://github.com/fpelliccioni/cppfront-usage).
 - **[/modern-cmake/cppfront](https://github.com/modern-cmake/cppfront).** A modern CMake (3.23+) build for cppfront, complete with automatic cpp2-to-cpp1 translation. Compatible with `find_package`, `add_subdirectory`, and `FetchContent`.
-- **[/JohelEGP/jegp.cmake_modules/#jegpcpp2](https://github.com/JohelEGP/jegp.cmake_modules/#jegpcpp2).** A CMake module to build Cpp2 source files.
-- **[Meson support for cppfront](https://nibblestew.blogspot.com/2022/10/using-cppfront-with-meson.html).** By Jussi Pakkanen, creator of Meson.
 - **[Sublime syntax highlighting for Cpp2](https://github.com/12Thanjo/cppfront-sublime).** By Andrew Feldman.
 - **[Visual Studio Code syntax highlighting for Cpp2](https://marketplace.visualstudio.com/items?itemName=elazarcoh.cpp2-syntax).** By Elazar Cohen. The [source code is available on GitHub](https://github.com/elazarcoh/cpp2-syntax).
