@@ -1,6 +1,6 @@
 ## Design summary
 
-> This is a brief summary of the current design. The rest of this page provides more detail about requirements and rationale.
+> This first short section is a brief summary of the current design. The rest of this page provides more detail about requirements and rationale.
 
 Stakes in the ground: Data flow is important, and data-lossy operations should be explicit (never default).
 
