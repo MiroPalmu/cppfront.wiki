@@ -8,7 +8,7 @@ When authoring a function in Cpp2: A Cpp2 function's outputs (its return value(s
 
 When calling a function using `x.f()` unified function call syntax (UFCS), the return value is *always* treated as "not discardable" even when calling an existing Cpp1 function that does not say Cpp1 `[[nodiscard]]`.
 
-To explicitly ignore a value, write `_ =` to assign it to the "don't care" wildcard. This works for both return values and arguments to `inout` and `out` parameters (see examples below).
+To explicitly ignore a value, write `_ =` to assign it to the "don't care" wildcard. For example: `_ = vec.emplace_back(1, 2, 3);`. This works for both return values and arguments to `inout` and `out` parameters (see examples below).
 
 
 ## Design rationale
