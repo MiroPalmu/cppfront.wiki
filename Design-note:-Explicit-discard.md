@@ -111,3 +111,50 @@ I considered various "discard" syntax alternatives, including among others:
    - Writing a global helper `discard: (_) = {}`, which thanks to UFCS could be used as either `discard(f());` or the fluent-style `f().discard()` (the latter similar to F# `|> ignore`).
 
 In the end, since Cpp2 already had `_` as a don't-care wildcard including for local variables that don't need a name (e.g., lock guards), the obvious and discoverable discard syntax just kept naturally gravitating toward `_ =`. (If I had used a `discard f();` or `f.discard()` style, I would have still identified the `_ =` style because it's so natural, but emitted an error with a "use <this other syntax> instead" helpful diagnostic. Since the motive for that was that `_ =` would be natural, eventually I stopped fighting it and embraced the natural notation.)
+
+### Initial usage experience
+
+When I made this change in cppfront, I had to use explicit discard myself in my Cpp2 code. Here is the initial experience with how often code had to write discards, first in `reflect.h2` which is the currently self-hosted part of cppfront, and in the regressions tests (which pretty heavily use the existing C++ standard library, which was not designed for mandatory-nodiscard).
+
+#### `reflect.h2` discard statistics
+
+```
+lines	767
+#hits	7
+rate	1 per 85 LOC
+```
+
+All the hits were from the same function:
+
+```
+7	STL container emplace_back
+```
+
+I actually think this added value: I didn't notice that C++20 had added a return value to `emplace_back`, and my personal taste is that I like having to explicitly say I don't want to use its return value (which, thanks to this, I now know about).
+
+Granted, if mandatory discard had been a lot noisier (if I'd had to discard a lot more often) I might feel less charitable. But this hit rate of just over 1 hit per 100 LOC didn't feel bad when writing new code.
+
+On to the regression test cases... there's a lot more regression test code, so will the experience be worse? I was surprised to see the result:
+
+### Regression test discard statistics
+
+```
+#lines	2,929
+#hits	14
+rate	1 per 209 LOC
+```
+
+It was actually better, and half of those results were a single function in a somewhat-artificial/"toy" UFCS test harness:
+
+```
+7	calling a local ufcs() test case support function
+ 		(in pure2-ufcs-member-access-and-chaining.cpp2)
+3	STL variant emplace
+2	fprintf
+1	STL container insert
+1	fclose
+```
+
+In most of the lower 7 cases, in my opinion the code was better or equal to the implicit discard version. My general reaction even to cases like `fprintf` was, "oh, right, that has a return value, doesn't it? it just feels right to (easily) explicitly say I'm not going to look at that return value."
+
+So, for my taste at least with the initial ~4 KLOC of examples, this feels like a good experience to me so far. We'll see how the experiment develops as we write more code with mandatory discard...
