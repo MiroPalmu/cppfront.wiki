@@ -124,7 +124,7 @@ lines	767
 rate	1 per 85 LOC
 ```
 
-All the hits were from the same function:
+All the hits were calls to the same function:
 
 ```
 7	STL container emplace_back
