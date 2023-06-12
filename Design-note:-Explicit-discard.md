@@ -2,9 +2,9 @@
 
 > This first short section is a brief summary of the current design. The rest of this page provides more detail about requirements and rationale.
 
-Stakes in the ground: Data flow is important, and data-lossy operations should be explicit (never default).
+Stakes in the ground: Data flow is important, and data-lossy operations should be explicit (certainly never default, and in this case making discards explicit is mandatory).
 
-When authoring a function: A Cpp2 function's outputs (its return value(s), and arguments to its `inout` parameters) are *always* "not discardable," including when called from Cpp1. There is no "discardable" opt-out.
+When authoring a function in Cpp2: A Cpp2 function's outputs (its return value(s), and arguments to its `inout` and `out` parameters) are *always* "not discardable," including when called from Cpp1. There is no "discardable" opt-out.
 
 When calling a function using `x.f()` unified function call syntax (UFCS), the return value is *always* treated as "not discardable" even when calling an existing Cpp1 function that does not say Cpp1 `[[nodiscard]]`.
 
