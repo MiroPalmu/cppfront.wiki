@@ -79,7 +79,7 @@ test2: () = {
 
 So the `_ =` discard syntax works naturally hand-in-hand with (a) Cpp2 dataflow-direction-based parameter passing and (b) Cpp2 definite last use.
 
-Note: All of the above is true if the `increment(value)` calls are written `value.increment()` instead, using UFCS. It's all the same.
+Note: All of the above is equally true if the `increment(value)` calls are written `value.increment()` instead, using UFCS. It's all the same.
 
 ### Experience in other languages
 
