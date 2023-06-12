@@ -114,7 +114,7 @@ In the end, since Cpp2 already had `_` as a don't-care wildcard including for lo
 
 ### Initial usage experience
 
-When I made this change in cppfront, I had to use explicit discard myself in my Cpp2 code. Here is the initial experience with how often code had to write discards, first in `reflect.h2` which is the currently self-hosted part of cppfront, and in the regressions tests (which pretty heavily use the existing C++ standard library, which was not designed for mandatory-nodiscard).
+When I made this change in cppfront, I had to use explicit discard myself in my Cpp2 code. Here is the initial experience with how often code had to write discards, first in `reflect.h2` which is the currently self-hosted part of cppfront, and in the regression tests (which pretty heavily use the existing C++ standard library, which was not designed for mandatory-nodiscard).
 
 #### `reflect.h2` discard statistics
 
