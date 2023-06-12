@@ -110,7 +110,7 @@ I considered various "discard" syntax alternatives, including among others:
 
    - Writing a global helper `discard: (_) = {}`, which thanks to UFCS could be used as either `discard(f());` or the fluent-style `f().discard()` (the latter similar to F# `|> ignore`).
 
-In the end, since Cpp2 already had `_` as a don't-care wildcard including for local variables that don't need a name (e.g., lock guards), the obvious and discoverable discard syntax just kept naturally gravitating toward `_ =`. (If I had used a `discard f();` or `f.discard()` style, I would have still identified the `_ =` style because it's so natural, but emitted an error with a "use <this other syntax> instead" helpful diagnostic. Since the motive for that was that `_ =` would be natural, eventually I stopped fighting it and embraced the natural notation.)
+In the end, since Cpp2 already had `_` as a don't-care wildcard including for local variables that don't need a name (e.g., lock guards), the obvious and discoverable discard syntax just kept naturally gravitating toward `_ =`. (If I had used a `discard f();` or `f.discard()` style, I would have still identified the `_ =` style because it's so natural, but emitted an error with a "use ((this other syntax)) instead" helpful diagnostic. Since the motive for that was that `_ =` would be natural, eventually I stopped fighting it and embraced the natural notation.)
 
 ### Initial usage experience
 
