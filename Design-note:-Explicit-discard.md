@@ -136,7 +136,7 @@ Granted, if mandatory discard had been a lot noisier (if I'd had to discard a lo
 
 On to the regression test cases... there's a lot more regression test code, so will the experience be worse? I was surprised to see the result:
 
-### Regression test discard statistics
+#### Regression test discard statistics
 
 ```
 #lines	2,929
