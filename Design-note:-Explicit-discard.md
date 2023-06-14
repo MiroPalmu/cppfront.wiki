@@ -98,7 +98,8 @@ This experience in other languages tends to support that:
 
 ### Alternatives considered
 
-For some of the interim design discussion, see the [Issue #305 comment thread](https://github.com/hsutter/cppfront/issues/305).
+For some of the interim design discussion, see the [Issue 231 comment thread](https://github.com/hsutter/cppfront/issues/231) and the
+[Issue #305 comment thread](https://github.com/hsutter/cppfront/issues/305).
 
 Among other things:
 
