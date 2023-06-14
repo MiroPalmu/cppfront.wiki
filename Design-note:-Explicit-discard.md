@@ -65,7 +65,7 @@ test2: () = {
 }
 ```
 
-This is an error. What's going on? Cpp2 recognizes that line A is the *last use* of `value`, and therefore automatically treats it as an rvalue... which cannot bind to an `inout T` (Cpp1 `T&`) parameter. This is a feature, not a bug -- Cpp2 is correctly diagnosing that a last use of `value` is not compatible with a parameter that has an `out` component and discards the value.
+This is an error. What's going on? Cpp2 recognizes that line A is the *last use* of `value`, and therefore automatically treats it as an rvalue... which cannot bind to an `inout T` (Cpp1 `T&`) parameter. This is a feature, not a bug -- Cpp2 is correctly diagnosing that a last use of `value` is not compatible with a parameter that has an `out` component, because it means no later code looks at the output value.
 
 So, in the current Cpp2 design, what's the answer? Just write the same `_ =` as usual, on a new line:
 
