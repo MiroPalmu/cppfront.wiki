@@ -33,7 +33,7 @@ For function callers:
 The design I've chosen to try for Cpp2 is the most elegant I can think of:
 
    - Stake in the ground: Data flow is important, and so it should always be explicit.
-   - Corollary: All outputs are important, so there should be no way for a function to say "discardable." This also simplifies the design by avoiding adding a modifier on a return value, and especially avoids adding a modifier on an `inout` parameter which would add a complication to parameter passing.
+   - Corollary: All outputs are important, so there should be no way for a function to say "discardable." This also simplifies the design by avoiding adding a modifier on a return value, and especially avoids adding a modifier on an `inout` or `out` parameter which would add a complication to parameter passing.
    - There is one way to discard: Assign to the `_` "don't care" wildcard. For example: `_ = func();`. This is natural because Cpp2 already uses `_` as a "don't-care" wildcard everywhere, and even if I didn't support that, users would try to write it.
 
 That's it.
