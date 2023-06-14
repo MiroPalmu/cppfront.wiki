@@ -155,6 +155,6 @@ It was actually better, and half of those results were a single function in a so
 1	fclose
 ```
 
-In most of the lower 7 cases, in my opinion the code was better or equal to the implicit discard version. My general reaction even to cases like `fprintf` was, "oh, right, that has a return value, doesn't it? it just feels right to (easily) explicitly say I'm not going to look at that return value."
+In most of the lower 7 cases, in my opinion the code readability was better or at least no worse than the previous implicit-discard version. My general reaction even to cases like `fprintf` was, "oh, right, that has a return value, doesn't it? it just feels right to (easily) explicitly say I'm not going to look at that return value."
 
 So, for my taste at least with the initial ~4 KLOC of examples, this feels like a good experience to me so far. We'll see how the experiment develops as we write more code with mandatory discard...
