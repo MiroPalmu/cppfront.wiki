@@ -2,6 +2,9 @@
 
 ### A: Postfix `$` is clear and unambiguous, and works well in all the places I want to allow capture in the language, not just string interpolation.
 
+(See also the ~3 minutes of [the CppCon 2022 talk starting at 1:30:53](https://youtu.be/ELeZAKCN4tY?t=5453).)
+
+
 I'm open to changing this syntax, but I view it as essential to aim for a single consistent capture syntax that works the same in all the places we do capture, where "capture" means "take an expression in this context and store a copy of its current value for use later."
 
 Here are four places this comes up, the first three of which are currently implemented in cppfront:
