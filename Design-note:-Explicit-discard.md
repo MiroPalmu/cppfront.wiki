@@ -38,9 +38,9 @@ The design I've chosen to try for Cpp2 is the most elegant I can think of:
 
 That's it.
 
-Q: Does this also cover the `inout` and `out` parameter cases?
+**Q: Does this also cover the `inout` and `out` parameter cases?**
 
-A: Yes. Given:
+**A: Yes.** Given:
 
 ```
 increment: (inout x: _) = { x++; }
