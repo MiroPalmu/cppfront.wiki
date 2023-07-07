@@ -89,6 +89,8 @@ Quoting the highlights:
 
 > the Right Thing is to use it widely ...
 
+> IMHO compilers should warn about discarded values for all comparison operators, all `begin` and `end` accessors, nearly all `const` member functions, etc. etc. ...
+
 > tl;dr do not assume from the absence of `[[nodiscard]]` attributes in the standard specification that the committee thinks it should be used sparingly. The opposite is true.
 
 
