@@ -43,7 +43,7 @@ That's it.
 **A: Yes.** Given:
 
 ```
-increment: (inout x: _) = { x++; }
+increment: (inout x) = { x++; }
 ```
 
 Consider this call site:
