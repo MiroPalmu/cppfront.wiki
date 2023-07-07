@@ -144,9 +144,9 @@ All the hits were calls to the same function:
 7	STL container emplace_back
 ```
 
-I actually think this added value: I didn't notice that C++20 had added a return value to `emplace_back`, and my personal taste is that I like having to explicitly say I don't want to use its return value (which, thanks to this, I now know about).
+I actually think this added value: Before this, I hadn't noticed that C++20 had added a return value to `emplace_back`. My personal taste is that I like having to explicitly say I don't want to use its return value (which, thanks to this, I now know about).
 
-Granted, if mandatory discard had been a lot noisier (if I'd had to discard a lot more often) I might feel less charitable. But this hit rate of just over 1 hit per 100 LOC didn't feel bad when writing new code.
+If mandatory discard had been a lot noisier (required a lot more often) I might feel less charitable. But this hit rate of just over 1 hit per 100 LOC didn't feel bad when writing new code.
 
 On to the regression test cases... there's a lot more regression test code, so will the experience be worse? I was surprised to see the result:
 
