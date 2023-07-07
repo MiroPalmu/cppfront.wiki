@@ -83,7 +83,7 @@ Note: All of the above is equally true if the `increment(value)` calls are writt
 
 ### Experience in C++
 
-Please see [this comment about `[[nodiscard]]` by Jonathan Wakely, ISO C++ committee Library working group chair](https://github.com/isocpp/CppCoreGuidelines/issues/2109#issuecomment-1625491991).
+Please see [this comment about `[[nodiscard]]`](https://github.com/isocpp/CppCoreGuidelines/issues/2109#issuecomment-1625491991)  by Jonathan Wakely, ISO C++ committee Library working group chair.
 
 Quoting the highlights:
 
