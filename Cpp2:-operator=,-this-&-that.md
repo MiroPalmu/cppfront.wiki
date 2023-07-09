@@ -28,7 +28,7 @@ A `this` parameter can additionally be declared as one of the following:
 - **`virtual`**: Writing `myfunc: (virtual this /*...*/)` defines a new virtual function.
 - **`override`**: Writing `myfunc: (override this /*...*/)` defines an override of an existing base class virtual function.
 - **`final`**: Writing `myfunc: (final this /*...*/)` defines a final override of an existing base class virtual function.
-- **`implicit`**: On a two-parameter `operator=` function, writing `operator=: (implicit out this, /*...*/)` defines a conversion function that can be used to perform implicit conversions to this type. Note that `implicit` only has an effect when the `operator=` function is used as a constructor (or is a conversion operator) -- the option governs whether this function can be used to implicitly generate a temporary object of this type, which is something only a constructor or conversion operator can do, an assignment operator does not.
+- **`implicit`**: On a two-parameter `operator=` function, writing `operator=: (implicit out this, /*...*/)` defines a conversion function that can be used to perform implicit conversions to this type. Note that `implicit` only has an effect when the `operator=` function is used as a default or converting constructor (or is a conversion operator) -- the option governs whether this function can be used to implicitly generate a temporary object of this type, which is something only a constructor or conversion operator can do, an assignment operator does not.
 
 
 ## `operator=` is the name for all value-setting functions: construction, assignment, conversion, and destruction
