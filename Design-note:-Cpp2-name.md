@@ -10,9 +10,9 @@ To have to explain less rather than more, I wanted to do my best to avoid a "cut
 
 I've received *many* suggestions; thank you for all the ideas! Roman numeral suggestions seem to be popular in the past week as of this writing:
 - One person suggested "CPPii". Rationale: spell "2" in Roman numerals.
-- A different person independently suggested "Cxxi". Rationale: C++ source file extensions sometimes use "cxx" already, **(*)** and using the Roman numeral "xxi" == 21 would connote a 21st-century design.
+- A different person independently suggested "Cxxi". Rationale: C++ source file extensions sometimes use "cxx" already [see Note], and using the Roman numeral "xxi" == 21 would connote a 21st-century design.
 
-> **(*)** Historical note: Why `.cxx`? Because the `xx` look like `++` that fell over. No, really! I didn't know that for many years, and I agree it's "cute" but it's also nonobvious, at least to me... see also (b) and (c).
+> Historical Note: Why `.cxx`? Because the `xx` look like `++` that fell over. No, really! I didn't know that for many years, and I agree it's "cute" but it's also nonobvious, at least to me... see also (b) and (c).
 
 I agree those suggestions are cute, and my reply was: "The Romans would get it! :)" Most C++ programmers today are non-Romans, though, and as much as possible I want to reduce the number of things to explain, and avoid creating new ones.
 
