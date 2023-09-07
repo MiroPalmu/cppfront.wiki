@@ -13,17 +13,19 @@ The beginnings of documentation...
 
 These Cpp2/cppfront design notes cover things like rationale for a given design choice, and alternatives considered. They are not intended to be exhaustive, but to give a basic answer to why something is the way it is, always subject to "this is an experiment! we'll learn."
 
-- **[[Design note: UFCS]].** Why does UFCS use fallback semantics (prefer a member function)? Doesn't that mean that adding a member function later could silently change behavior of existing call sites?
-- **[[Design note: Explicit discard]].** How does Cpp2 treat "ignore this value" discarding consistently across return values, arguments to `inout` parameters, and arguments to `out` parameters? Why does Cpp2 make "no-discard" mandatory, including when using UFCS to call existing APIs that do not say Cpp1 `[[nodiscard]]`?
-- **[[Design note: const objects by default]].** Should objects be `const`? Mostly yes.
-- **[[Design note: unsafe code]].** Yes, I intend that we should be able to write very-low-level facilities in Cpp2. No, that doesn't mean a monolithic "unsafe" block... I think we can do better.
 - **[[Design note: ABI]].** Cpp2 is ABI-neutral, but its immunity from backward compatibility constraints presents an opportunity for link-level improvements, not just source-level improvements.
+- **[[Design note: Capture]].** Should the syntax be suffix `$` or something else?
+- **[[Design note: const objects by default]].** Should objects be `const`? Mostly yes.
+function later could silently change behavior of existing call sites?
+- **[[Design note: Cpp2 name]].** Why "Cpp2," instead of "C++2" or "Athena" or "Cppii" or something else?
+- **[[Design note: Explicit discard]].** How does Cpp2 treat "ignore this value" discarding consistently across return values, arguments to `inout` parameters, and arguments to `out` parameters? Why does Cpp2 make "no-discard" mandatory, including when using UFCS to call existing APIs that do not say Cpp1 `[[nodiscard]]`?
+- **[[Design note: Namespaces]].** Should namespaces be their own standalone feature, as in Cpp1? Maybe, but I'm going to see if we 
 - **[[Design note: Postfix operators]].** Why are unary `*` and `&` postfix? What about `++`? Why does the `->` operator naturally disappear?
 - **[[Design note: Postfix unary operators vs binary operators]].** What about examples like `a**b`?
-- **[[Design note: Namespaces]].** Should namespaces be their own standalone feature, as in Cpp1? Maybe, but I'm going to see if we can do better using metaclass functions and partial types.
-- **[[Design note: Unambiguous parsing]].** How does Cpp2 parse things that seem ambiguous and/or challenging, like `a<b>c,d>`?
 - **[[Design note: Replacing the preprocessor with reflection and generation]].** How will we handle cross-platform code without the preprocessor? For example, `#if WIN32 > use this`, and `#if LINUX > use that`?
-- **[[Design note: Capture]].** Should the syntax be suffix `$` or something else?
+can do better using metaclass functions and partial types.
+- **[[Design note: UFCS]].** Why does UFCS use fallback semantics (prefer a member function)? Doesn't that mean that adding a member - **[[Design note: Unambiguous parsing]].** How does Cpp2 parse things that seem ambiguous and/or challenging, like `a<b>c,d>`?
+- **[[Design note: unsafe code]].** Yes, I intend that we should be able to write very-low-level facilities in Cpp2. No, that doesn't mean a monolithic "unsafe" block... I think we can do better.
 
 ## Related projects
 
