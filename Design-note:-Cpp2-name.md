@@ -8,7 +8,7 @@
 
 To have to explain less rather than more, I wanted to do my best to avoid a "cute fun" name whose meaning is not self-documenting.
 
-I've received *many* suggestions; thank you for all the ideas! Roman numeral suggestions seem to be popular: In just the past week (as of this writing):
+I've received *many* suggestions; thank you for all the ideas! Roman numeral suggestions seem to be popular in the past week as of this writing:
 - One person suggested "CPPii". Rationale: spell "2" in Roman numerals.
 - A different person independently suggested "Cxxi". Rationale: C++ source file extensions sometimes use "cxx" already, and using the Roman numeral "xxi" == 21 would connote a 21st-century design. (Historical note: Why `.cxx`? Because the "xx" look like "++" that fell over. No, really! I didn't know that for many years, and I agree it's "cute" but it's also nonobvious... see also (c).)
 
