@@ -18,9 +18,11 @@ I agree those suggestions are cute, and my reply was: "The Romans would get it! 
 
 Many people have suggested "C++2," but a major reason I chose “Cpp2” instead was specifically to address those "+" characters.
 
-To this day, non-alphanumeric names cause ongoing problems for all languages that use them (e.g., C++, C#). The result is that for web searches, domain names, and many other uses those languages have to use workarounds anyway (e.g., "CSharp" as in `https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/`, and ".NET Foundation" instead of "C# Foundation"). It's time we learned from this hard-won experience: In the 21st century, I really don’t know why anyone would put a non-alphanumeric symbol in a programming language name.
+To this day, non-alphanumeric names cause ongoing problems for all programming languages and systems that use them (e.g., C++, C#, .NET). The result is that for web searches, domain names, and many other uses those languages have to use workarounds anyway (e.g., "CSharp" as in `https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/`, and "dotnet" as in `https://dotnetfoundation.org/`).
 
-So I felt a desire to address it too. And there seemed to be an elegant and obvious way, namely (c)...
+It's time we learned from this hard-won experience: In the 21st century, I really don’t know why anyone would put a non-alphanumeric symbol in the name of a programming language. (Really, it seems to me this applies to any product: Even a TV ad for a consumer product that has a non-alphanum character in its name would be creating needless work for themselves, and reduce advertising effectiveness, because of having to teach people a suitable social media hashtag that's different from the actual product name, if the special characters aren't allowed in hashtag names on all the social media they want to use.)
+
+And, as always in this project, I don't want to invent a new solution... I think that the most elegant and obvious way to accomplish (b) is to embrace the de facto solution to that very problem we already have and use everywhere, namely (c)...
 
 ### (C) Embrace the existing *de facto* general name for C++, which is already "Cpp."
 
