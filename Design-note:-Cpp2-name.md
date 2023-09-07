@@ -6,7 +6,7 @@
 
 #### (A) Keep it short and self-documenting.
 
-To have to explain less rather than more, I was to do my best to avoid a "cute fun" name whose meaning is not self-documenting.
+To have to explain less rather than more, I wanted to do my best to avoid a "cute fun" name whose meaning is not self-documenting.
 
 I've received *many* suggestions; thank you for all the ideas! Roman numeral suggestions seem to be popular: In just the past week (as of this writing):
 - One person suggested "CPPii". Rationale: spell "2" in Roman numerals.
