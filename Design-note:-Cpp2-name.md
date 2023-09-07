@@ -1,6 +1,6 @@
 ### Q: Why call it "Cpp2"? How about [many other suggestions here]?
 
-### A: Because my goal with all of Cpp2 is to address existing problems in C++ by embracing the solutions and guidance we've already de facto adopted, and to have to explain less rather than more.
+### A: For the same reason as all choices in Cpp2: The goal is to address existing problems in C++ by embracing the solutions and guidance we've already de facto adopted, and to have to explain less rather than more.
 
 "Cpp2" is the best I've found to achieve those goals, for three main reasons...
 
