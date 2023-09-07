@@ -24,7 +24,8 @@ function later could silently change behavior of existing call sites?
 - **[[Design note: Postfix unary operators vs binary operators]].** What about examples like `a**b`?
 - **[[Design note: Replacing the preprocessor with reflection and generation]].** How will we handle cross-platform code without the preprocessor? For example, `#if WIN32 > use this`, and `#if LINUX > use that`?
 can do better using metaclass functions and partial types.
-- **[[Design note: UFCS]].** Why does UFCS use fallback semantics (prefer a member function)? Doesn't that mean that adding a member - **[[Design note: Unambiguous parsing]].** How does Cpp2 parse things that seem ambiguous and/or challenging, like `a<b>c,d>`?
+- **[[Design note: UFCS]].** Why does UFCS use fallback semantics (prefer a member function)? Doesn't that mean that adding a member 
+- **[[Design note: Unambiguous parsing]].** How does Cpp2 parse things that seem ambiguous and/or challenging, like `a<b>c,d>`?
 - **[[Design note: unsafe code]].** Yes, I intend that we should be able to write very-low-level facilities in Cpp2. No, that doesn't mean a monolithic "unsafe" block... I think we can do better.
 
 ## Related projects
