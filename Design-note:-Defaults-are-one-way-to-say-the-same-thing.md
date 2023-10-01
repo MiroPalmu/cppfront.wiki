@@ -40,6 +40,61 @@ And if we read them bottom to top, we see how we can just add more and more powe
 
 Even those last two lines show an existing default: It is already true in today's C and C++ that `{ statement; }` and `statement;` have identical meaning (except for macro effects), the braces are just optional and we nearly never bother to write them around individual statements (except in today's C and C++ branch bodies to guard against macro effects, which Cpp2 eliminates as a problem).
 
+### More about block/statement parameters
+
+The third case above shows how a block or statement parameter list does the same work as “`let`” variables in other languages, but without a “`let`” keyword.
+
+This subsumes all the special-cased Cpp1 loop/branch scope variables we have today. And it does it more generally than in Cpp1 today, because you can declare data flow direction (and `const` is the default which is right), and you can declare multiple parameters easily which you can't currently do with the Cpp1 loop/branch scope variables. Consider these examples:
+
+```
+//  Cpp2                               // C/C++ equivalent
+//  (default 'in' == const)            // (& since which version)
+
+(     x:int = f()) if x>1              // C++17: if (int x = f(); x>1)
+                                           // note x is available inside the else too
+
+(     x:int = f()) inspect x           // C++17: switch (int x = f(); x)
+
+(copy x:int = f()) for x>1 next x--    // K&R C: for (int x = f(); x>1; --x)
+
+(     x:int = f()) for range do (e)    // C++20: for (int x = f(); auto const& e : range)
+
+(     x:int = f(), copy i:=0) for range next i++ do (e)
+                                       // C++20: { int x=f(); for (auto i = 0; auto const& e : range) { ++i;
+
+(copy x:int = f()) while x>1           // not yet allowed for 'while' in C++20
+
+(copy x:int = f()) do { } while x>1    // not yet allowed for 'do' in C++20
+
+(copy x:int = f()) try                 // not yet allowed for 'try' in C++20
+                                           // note x would be available inside the catch too
+```
+
+> Note: `try` has not yet been implemented in cppfront
+
+So this now works, pasting from test case `pure2-statement-scope-parameters.cpp2`:
+
+```
+main: (args) = 
+{
+    local_int := 42;
+ 
+    //  'in' statement scope variable
+    // declares read-only access to local_int via i
+    (i := local_int) for args do (arg) {
+        std::cout << i << "\n";       // prints 42
+    }
+ 
+    //  'inout' statement scope variable
+    // declares read-write access to local_int via i
+    (inout i := local_int) {
+        i++;
+    }
+    std::cout << local_int << "\n";   // prints 43
+}
+```
+
+Note that block parameters enable us to use the same declarative data-flow for local statements and blocks as for functions: Above, we declare a block (a statement, in this case a single loop, is implicitly treated as a block) that is read-only with respect to the local variable, and declare another to be read-write with respect to that variable. Being able to declare data flow is important for writing correct and safe code.
 
 ## More design rationale
 
@@ -63,3 +118,41 @@ There seems to be demand for this, because we've had many C++ proposals for such
 - in [GitHub projects using macros](https://vector-of-bool.github.io/2021/04/20/terse-lambda-macro.html)),
 
 but none of those (or at least not their terse parts) have been accepted for the standard yet. So I'm trying to help satisfy a need other people have identified and explore what it would like like to fill it, to gather evidence and experience for whether and how it can be done in C++ for all C++ programmers.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
