@@ -59,8 +59,8 @@ This subsumes all the special-cased Cpp1 loop/branch scope variables we have tod
 
 (     x:int = f()) for range do (e)    // C++20: for (int x = f(); auto const& e : range)
 
-(     x:int = f(), copy i:=0) for range next i++ do (e)
-                    // C++20: { int x=f(); for (auto i = 0; auto const& e : range) { ++i;
+(     x:int = f(), copy i:=0)          // C++20: { int x=f(); for (auto i = 0;
+          for range next i++ do (e)    //              auto const& e : range) { ++i;
 
 (copy x:int = f()) while x>1           // not yet allowed for 'while' in C++20
 
