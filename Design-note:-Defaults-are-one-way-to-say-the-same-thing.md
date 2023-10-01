@@ -30,7 +30,7 @@ f:(x: int = init) = statement;  // same, { } is implicit
 
 If we read those top to bottom, we see how the general function syntax just lets us omit more and more syntax if we aren't currently using it:
 - declaring an anonymous function is exactly the same as any function, just has no name (and still has `:` because we're declaring something new);
-- a parameterized block or statement is exactly the same as a function used in just this one place, so it just drops `:` since we're not declaring a separate entity (and drop `=` too because we're also not setting its value; and
+- a parameterized block or statement is exactly the same as a function used in just this one place, so it just drops `:` since we're not declaring a separate entity (and drop `=` too because we're also not setting its value); and
 - an ordinary block or statement is exactly the same but with no parameter list, so it just omits the parameter list (and the ordinary block/statement syntax just falls out).
 
 And if we read them bottom to top, we see how we can just add more and more power by opting into using it:
