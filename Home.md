@@ -33,6 +33,7 @@ can do better using metaclass functions and partial types.
 
 Here are some useful projects related to cppfront. These are created and maintained by other people (thanks!), so please direct questions and bug report to the authors. If you think I'm linking to one that shouldn't be linked to, please open an issue and explain why; thanks!
 
+- **[xmake support for Cpp2/cppfront](https://xmake.io/#/guide/project_examples?id=cppfront-program). Here is [the PR that added support](https://github.com/xmake-io/xmake/pull/4140/files).
 - **[Clang Format with Cpp2 support](https://github.com/JohelEGP/llvm-project/wiki/Format-Cpp2).** By Johel Ernesto Guerrero Peña. A Clang Format fork with support for Cpp2 syntax.
 - **[Meson support for cppfront](https://nibblestew.blogspot.com/2022/10/using-cppfront-with-meson.html).** By Jussi Pakkanen, creator of Meson.
 - **[/JohelEGP/jegp.cmake_modules/#jegpcpp2](https://github.com/JohelEGP/jegp.cmake_modules/#jegpcpp2).** By Johel Ernesto Guerrero Peña. A CMake module to build Cpp2 source files.
