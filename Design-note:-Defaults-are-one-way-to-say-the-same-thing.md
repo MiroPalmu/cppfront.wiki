@@ -24,7 +24,7 @@ f:(x: int = init) = statement;  // same, { } is implicit
   (x: int = init)   { ... }     // x is a parameter to the block
   (x: int = init)   statement;  // same, { } is implicit
 
-                    { ... }     // x is a parameter to the block
+                    { ... }     // an ordinary block
                     statement;  // same, { } is implicit
 ```
 
