@@ -117,7 +117,7 @@ There seems to be demand for this, because we've had many C++ proposals for such
 - in [Boost.Lambda](https://www.boost.org/doc/libs/1_62_0/doc/html/lambda.html) they had just such a terse body syntax before C++ language lambdas existed, and
 - in [GitHub projects using macros](https://vector-of-bool.github.io/2021/04/20/terse-lambda-macro.html)),
 
-but none of those (or at least not their terse parts) have been accepted for the standard yet. So I'm trying to help satisfy a need other people have identified and explore what it would like like to fill it, to gather evidence and experience for whether and how it can be done in C++ for all C++ programmers.
+but none of those (or at least not their terse parts) have been accepted for the standard yet. So I'm trying to help satisfy a need other people have identified and explore what it would look like to fill it, to gather evidence and experience for whether and how it can be done in C++ for all C++ programmers.
 
 
 
