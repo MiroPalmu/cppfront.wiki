@@ -6,6 +6,7 @@ This wiki collects some Cpp2 language design notes, and links to related project
 
 The beginnings of documentation...
 
+- **[[Using Cpp2 in Visual Studio]].** Set up VS to build your `.cpp2` file, and error output and debugging should Just Work.
 - **[`operator=`, `this` & `that`](wiki/Cpp2:-operator=,-this-&-that).** Unification of { copy, move, convert } x { construction, assignment }, with notes about how they are related and the special `this` and `that` parameters.
 
 
