@@ -41,3 +41,4 @@ That's all I did, and all that was just to invoke cppfront to build.
 The IDE just picks up the rest from:
 - the cppfront error messages in `filename(line, col)` format which VS recognizes and merges any diagnostic output in the normal Errors window (if your IDE prefers `filename:line:col` just use the cppfront `-format-colon-errors` command line option)
 - the `#line` directives cppfront emits in the generated `.cpp` file so the debugger knows to step through the `.cpp2` file (`#line` emission is on by default, but if you choose `-clean-cpp1` these will be suppressed and then the debugger will step through the generated C++ code instead)
+- every "syntax 2" type/function/object is still just an ordinary C++ type/function/object, so the debugger visualizers just work (including for all the `std::` types which are used directly as usual, and any custom visualizers you have for your own types or popular library types)
