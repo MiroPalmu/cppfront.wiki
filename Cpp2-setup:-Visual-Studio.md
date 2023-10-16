@@ -16,19 +16,11 @@ In the Solution Explorer, I just right-clicked on Source Files and picked Add to
 
 ### 2. Tell VS to build that file using a custom build step to invoke cppfront
 
-For some reason I first had to go into the Project > App Properties menu:
-
-![image](https://github.com/hsutter/cppfront/assets/1801526/ed914752-8498-4e9a-a9bf-2889d734c214)
-
-There, I added a Custom Build Tool:
-
-![image](https://github.com/hsutter/cppfront/assets/1801526/17fa0ab3-8d87-473e-a7d4-57335661dee7)
-
-Then in Solution Explorer I could right-click on the .cpp2 file and select Properties:
+In Solution Explorer I could right-click on the .cpp2 file and select Properties:
 
 ![image](https://github.com/hsutter/cppfront/assets/1801526/f8938383-7c92-4959-860d-5f1c2e31d627)
 
-And select the custom build tool there too:
+And select the custom build tool:
 
 ![image](https://github.com/hsutter/cppfront/assets/1801526/c25f206e-f6b5-4e50-ac0f-e77b0a7fb9f6)
 
