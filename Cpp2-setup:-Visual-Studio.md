@@ -3,7 +3,7 @@ At the end of my CppCon 2023 talk, I showed debugging Cpp2 in Visual Studio. Sev
 Overview:
 
 - Add the `.cpp2` file to the project.
-- Tell VS to build that file using a custom build step to invoke cppfront. (I assume you already have cppfront installed.)
+- Tell VS to build that file using a custom build tool to invoke cppfront. (I assume you already have cppfront installed.)
 - That's it, once it builds the IDE and debugger should just pick up the error messages and debug step through the `.cpp2` file.
 
 ## Step by step
@@ -14,7 +14,7 @@ In the Solution Explorer, I just right-clicked on Source Files and picked Add to
 
 ![image](https://github.com/hsutter/cppfront/assets/1801526/0be904e4-4222-40bc-85e4-b573d6371d2d)
 
-### 2. Tell VS to build that file using a custom build step to invoke cppfront
+### 2. Tell VS to build that file using a custom build tool to invoke cppfront
 
 In Solution Explorer I could right-click on the .cpp2 file and select Properties:
 
