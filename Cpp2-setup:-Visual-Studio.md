@@ -20,9 +20,9 @@ In Solution Explorer I could right-click on the .cpp2 file and select Properties
 
 ![image](https://github.com/hsutter/cppfront/assets/1801526/f8938383-7c92-4959-860d-5f1c2e31d627)
 
-And select the custom build tool:
+And add the custom build tool:
 
-![image](https://github.com/hsutter/cppfront/assets/1801526/c25f206e-f6b5-4e50-ac0f-e77b0a7fb9f6)
+![image](https://github.com/hsutter/cppfront/assets/1801526/1307ac57-6c3b-4c83-b606-f5c626867ebf)
 
 Note that I had to also tell it that the custom build tool produced the .cpp file.
 
