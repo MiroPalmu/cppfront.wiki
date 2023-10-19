@@ -21,21 +21,13 @@ And then also in Solution Explorer, right-click on the `.cpp` file Properties an
 
 ### 2. Tell VS to build that file using a custom build tool to invoke cppfront
 
-In Solution Explorer I could right-click on the `.cpp2` file and select Properties:
-
-<p align="center"><img height="600" src="https://github.com/hsutter/cppfront/assets/1801526/f8938383-7c92-4959-860d-5f1c2e31d627"></p>
-
-And add the custom build tool:
+In Solution Explorer I could right-click on the `.cpp2` file and select Properties, and add the custom build tool:
 
 <p align="center"><img width="600" src="https://github.com/hsutter/cppfront/assets/1801526/1307ac57-6c3b-4c83-b606-f5c626867ebf"></p>
 
 Note that I had to also tell it that the custom build tool produced the `.cpp` file.
 
-Also, be sure to put the /cppfront/include directory on your INCLUDE path, in Solution Explorer right-click the app and select Properties:
-
-<p align="center"><img height="600" src="https://github.com/hsutter/cppfront/assets/1801526/3d1ee1fc-b098-4318-9ed5-8c2137f7de35"></p>
-
-And add it to the VC++ Directories > Include Directories:
+Also, be sure to put the /cppfront/include directory on your INCLUDE path, in Solution Explorer right-click the app and select Properties, and add it to the VC++ Directories > Include Directories:
 
 <p align="center"><img width="600" src="https://github.com/hsutter/cppfront/assets/1801526/866fc2b8-bfca-4568-823b-f0fecfae27f5"></p>
 
