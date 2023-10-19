@@ -12,32 +12,32 @@ Overview:
 
 In the Solution Explorer, I just right-clicked on Source Files and picked Add to add the file to the project.
 
-<img align="right" width="600" src="https://github.com/hsutter/cppfront/assets/1801526/0be904e4-4222-40bc-85e4-b573d6371d2d">
+<p align="center"><img width="600" src="https://github.com/hsutter/cppfront/assets/1801526/0be904e4-4222-40bc-85e4-b573d6371d2d"></p>
 
 And then also in Solution Explorer, right-click on the `.cpp` file Properties and make sure it's in C++20 (or C++latest) mode.
 
-<img align="right" width="600" src="https://github.com/hsutter/cppfront/assets/1801526/f7a25778-5056-41b3-a6e3-3034bf0587fd">
+<p align="center"><img width="600" src="https://github.com/hsutter/cppfront/assets/1801526/f7a25778-5056-41b3-a6e3-3034bf0587fd"></p>
 
 
 ### 2. Tell VS to build that file using a custom build tool to invoke cppfront
 
 In Solution Explorer I could right-click on the .cpp2 file and select Properties:
 
-<img align="right" width="600" src="https://github.com/hsutter/cppfront/assets/1801526/f8938383-7c92-4959-860d-5f1c2e31d627">
+<p align="center"><img width="600" src="https://github.com/hsutter/cppfront/assets/1801526/f8938383-7c92-4959-860d-5f1c2e31d627"></p>
 
 And add the custom build tool:
 
-<img align="right" width="600" src="https://github.com/hsutter/cppfront/assets/1801526/1307ac57-6c3b-4c83-b606-f5c626867ebf">
+<p align="center"><img width="600" src="https://github.com/hsutter/cppfront/assets/1801526/1307ac57-6c3b-4c83-b606-f5c626867ebf"></p>
 
 Note that I had to also tell it that the custom build tool produced the .cpp file.
 
 Also, be sure to put the /cppfront/include directory on your INCLUDE path, in Solution Explorer right-click the app and select Properties:
 
-<img align="right" width="600" src="https://github.com/hsutter/cppfront/assets/1801526/3d1ee1fc-b098-4318-9ed5-8c2137f7de35">
+<p align="center"><img width="600" src="https://github.com/hsutter/cppfront/assets/1801526/3d1ee1fc-b098-4318-9ed5-8c2137f7de35"></p>
 
 And add it to the VC++ Directories > Include Directories:
 
-<img align="right" width="600" src="https://github.com/hsutter/cppfront/assets/1801526/866fc2b8-bfca-4568-823b-f0fecfae27f5">
+<p align="center"><img width="600" src="https://github.com/hsutter/cppfront/assets/1801526/866fc2b8-bfca-4568-823b-f0fecfae27f5"></p>
 
 ### That's it
 
