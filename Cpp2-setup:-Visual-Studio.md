@@ -23,7 +23,7 @@ And then also in Solution Explorer, right-click on the `.cpp` file Properties an
 
 In Solution Explorer I could right-click on the .cpp2 file and select Properties:
 
-<p align="center"><img width="600" src="https://github.com/hsutter/cppfront/assets/1801526/f8938383-7c92-4959-860d-5f1c2e31d627"></p>
+<p align="center"><img height="600" src="https://github.com/hsutter/cppfront/assets/1801526/f8938383-7c92-4959-860d-5f1c2e31d627"></p>
 
 And add the custom build tool:
 
