@@ -12,7 +12,7 @@ Overview:
 
 In the Solution Explorer, I just right-clicked on Source Files and picked Add to add the file to the project.
 
-<img align="right" width="100" height="100" src="https://github.com/hsutter/cppfront/assets/1801526/0be904e4-4222-40bc-85e4-b573d6371d2d">
+<img align="right" width="400" src="https://github.com/hsutter/cppfront/assets/1801526/0be904e4-4222-40bc-85e4-b573d6371d2d">
 
 ![image](https://github.com/hsutter/cppfront/assets/1801526/0be904e4-4222-40bc-85e4-b573d6371d2d)
 
