@@ -2,17 +2,22 @@ At the end of my CppCon 2023 talk, I showed debugging Cpp2 in Visual Studio. Sev
 
 Overview:
 
-- Add the `.cpp2` file to the project.
-- Tell VS to build that file using a custom build tool to invoke cppfront. (I assume you already have cppfront installed.)
-- That's it, once it builds the IDE and debugger should just pick up the error messages and debug step through the `.cpp2` file.
+- Add the `.cpp2` file to the project, and ensure the `.cpp` is in C++20 mode
+- Tell VS to build that file using a custom build tool to invoke cppfront (I assume you already have cppfront installed)
+- That's it, once it builds the IDE and debugger should just pick up the error messages and debug step through the `.cpp2` file
 
 ## Step by step
 
-### 1. Add the .cpp2 file to the project
+### 1. Add the .cpp2 file to the project, and ensure the `.cpp` is in C++20 mode
 
 In the Solution Explorer, I just right-clicked on Source Files and picked Add to add the file to the project.
 
 ![image](https://github.com/hsutter/cppfront/assets/1801526/0be904e4-4222-40bc-85e4-b573d6371d2d)
+
+And then also in Solution Explorer, right-click on the `.cpp` file Properties and make sure it's in C++20 (or C++latest) mode.
+
+![image](https://github.com/hsutter/cppfront/assets/1801526/f7a25778-5056-41b3-a6e3-3034bf0587fd)
+
 
 ### 2. Tell VS to build that file using a custom build tool to invoke cppfront
 
