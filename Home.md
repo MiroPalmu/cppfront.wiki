@@ -2,13 +2,9 @@ Welcome to the cppfront wiki!
 
 This wiki collects some Cpp2 language design notes, and links to related projects.
 
-## Cpp2 info
+## Cpp2 documentation
 
-The beginnings of documentation...
-
-- **[[Cpp2 Setup: Visual Studio]].** Set up VS to build your `.cpp2` file, and error output and debugging should Just Work.
-- **[`operator=`, `this` & `that`](wiki/Cpp2:-operator=,-this-&-that).** Unification of { copy, move, convert } x { construction, assignment }, with notes about how they are related and the special `this` and `that` parameters.
-
+See work in progress documentation at [https://hsutter.github.io/cppfront](https://hsutter.github.io/cppfront).
 
 ## Design notes
 
